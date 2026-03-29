@@ -1,6 +1,6 @@
 /* Tile Wrapper */
 .tile {
-  width: var(--tile-size);
+  width: var(--tile-width, var(--tile-size));
   height: var(--tile-size);
   perspective: 400px;
   background: #111;
@@ -34,13 +34,13 @@
 
 .tile-front span,
 .tile-back span {
-  font-size: calc(var(--tile-size) * 0.52);
+  font-size: calc(var(--tile-size) * 0.65);
   font-weight: 700;
   color: #FFFFFF;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   line-height: 1;
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Barlow Condensed', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
 .tile-back {
@@ -55,8 +55,8 @@
   left: 0;
   right: 0;
   top: 50%;
-  height: 1px;
-  background: rgba(0, 0, 0, 0.3);
+  height: 2px;
+  background: rgba(0, 0, 0, 0.65);
   pointer-events: none;
 }
 

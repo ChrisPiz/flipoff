@@ -1,9 +1,9 @@
 import { MESSAGES, MESSAGE_INTERVAL, TOTAL_TRANSITION } from './constants.js';
 
 export class MessageRotator {
-  constructor(board) {
+  constructor(board, messages = MESSAGES) {
     this.board = board;
-    this.messages = MESSAGES;
+    this.messages = messages;
     this.currentIndex = -1;
     this._timer = null;
     this._paused = false;
